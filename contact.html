@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Link 1 Telecom to schedule an ERRCS inspection or get a quote. Central Valley and Bay Area, California." />
+  <title>Contact — Link 1 Telecom</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo-square.png" alt="Link 1 Telecom logo" />
+    Link 1 Telecom
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html" class="btn-nav">Request a Quote</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-label">Get in Touch</span>
+    <h1>Let's get your building <em>on the schedule</em>.</h1>
+    <p>Tell us a little about your property and we'll get back to you within one business day with a quote and available inspection dates.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="contact-grid">
+
+      <!-- CONTACT INFO -->
+      <div>
+        <p class="section-label">Reach Out Directly</p>
+        <h2 class="section-title" style="font-size:1.8rem;">The fastest way to reach us.</h2>
+        <p style="color:var(--gray-500);margin-bottom:2rem;font-size:0.95rem;line-height:1.7;">Call or email us directly — we respond to every inquiry within one business day. No call centers, no ticketing systems.</p>
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <span>Phone</span>
+              <a href="tel:+19252403054">(925) 240-3054</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <span>Email</span>
+              <a href="mailto:info@link1telecom.com">info@link1telecom.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <span>Service Area</span>
+              <p>Central Valley &amp; Bay Area, California</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <span>Hours</span>
+              <p>Mon–Fri, 7am–6pm PT</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div>
+        <p class="section-label">Request a Quote</p>
+        <h2 class="section-title" style="font-size:1.8rem;">Tell us about your property.</h2>
+        <p style="color:var(--gray-500);margin-bottom:1.75rem;font-size:0.95rem;line-height:1.7;">The more detail you share, the faster we can quote. All fields marked * are required.</p>
+
+        <form id="quoteForm" action="https://formspree.io/f/placeholder" method="POST">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Jane Smith" />
+          </div>
+          <div class="form-group">
+            <label for="company">Company / Organization</label>
+            <input type="text" id="company" name="company" placeholder="Acme Property Management" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" />
+          </div>
+          <div class="form-group">
+            <label for="address">Property Address or Portfolio</label>
+            <input type="text" id="address" name="address" placeholder="123 Main St, Stockton CA or multiple properties" />
+          </div>
+          <div class="form-group">
+            <label for="service">What do you need?</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>Annual ERRCS inspection</option>
+              <option>New system testing / commissioning</option>
+              <option>Third-party verification</option>
+              <option>Multi-property scheduling</option>
+              <option>Just have a question</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="notes">Anything else we should know?</label>
+            <textarea id="notes" name="notes" placeholder="System details, deadline, AHJ requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Request →</button>
+          <p id="formSuccess" style="display:none;color:var(--accent);font-weight:600;margin-top:1rem;text-align:center;">✓ Message sent! We'll be in touch within one business day.</p>
+        </form>
+
+        <script>
+          const form = document.getElementById('quoteForm');
+          form.addEventListener('submit', function(e) {
+            // Formspree handles actual submission; show success message
+            setTimeout(() => {
+              document.getElementById('formSuccess').style.display = 'block';
+            }, 500);
+          });
+        </script>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo">
+        <img src="assets/logo-square.png" alt="Link 1 Telecom" />
+        Link 1 Telecom
+      </a>
+      <p class="footer-tagline">Certified ERRCS annual inspection and testing for commercial and multi-family buildings in the Bay Area and Central Valley.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Site</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="footer-contact">
+        <a href="tel:+19252403054">(925) 240-3054</a>
+        <a href="mailto:info@link1telecom.com">info@link1telecom.com</a>
+        <p>Central Valley &amp; Bay Area, CA</p>
+        <p>Mon–Fri, 7am–6pm PT</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 L1T Testing LLC. All rights reserved.</span>
+    <span>ERRCS · BDA · DAS · Inspections</span>
+  </div>
+</footer>
+
+</body>
+</html>
